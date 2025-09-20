@@ -59,6 +59,8 @@ venv.bak/
 # Build artifacts
 build/
 dist/
+# 실행파일만 포함하고 빌드 폴더는 제외
+!dist/QR코드생성기
 
 # Generated QR codes
 generated_qr.png
